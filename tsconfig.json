@@ -1,14 +1,1 @@
-{
-  "files": [],
-  "references": [
-    {
-      "path": "./packages/core"
-    },
-    {
-      "path": "./packages/mcp-server"
-    },
-    {
-      "path": "./packages/cli"
-    }
-  ]
-}
+{"files": [], "references": [{"path": "./packages/core"}, {"path": "./packages/mcp-server"}, {"path": "./packages/cli"}], "compilerOptions": {"baseUrl": ".", "paths": {"lotterymcp-core": ["./packages/core/src"], "lotterymcp-server": ["./packages/mcp-server/src"], "neuxnbcp": ["./packages/cli/src"]}}}

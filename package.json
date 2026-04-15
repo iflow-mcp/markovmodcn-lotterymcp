@@ -1,25 +1,33 @@
 {
-  "name": "nexusbot-lottery-mcp",
+  "name": "@iflow-mcp/markovmodcn-lotterymcp",
   "private": true,
   "version": "0.1.0",
   "description": "Lotterymcp monorepo for the NEUXSBOT lottery service",
   "license": "MIT",
   "packageManager": "npm@11.11.0",
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=20"
   },
-  "workspaces": [
-    "packages/*",
-    "apps/*"
-  ],
+  "workspaces": ["packages/*", "apps/*"],
   "scripts": {
     "build": "tsc -b packages/core packages/mcp-server packages/cli",
     "dev": "npm run build && node packages/cli/dist/index.js --help",
     "test": "python -m unittest discover tests/python && npm run build && node --test tests/banner-render.test.mjs tests/cli-help.test.mjs tests/core-client.test.mjs tests/mcp-server.test.mjs tests/publish-package.test.mjs tests/python-runtime.test.mjs",
     "pack:win": "node -e \"console.log('pack:win is reserved for Task 8 portable packaging.')\""
   },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.22.0",
+    "zod": "^3.24.1"
+  },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "typescript": "^5.7.3"
-  }
+  },
+  "files": [
+    "packages/core/dist",
+    "packages/mcp-server/dist",
+    "packages/cli/dist",
+    "README.md",
+    "LICENSE"
+  ]
 }
